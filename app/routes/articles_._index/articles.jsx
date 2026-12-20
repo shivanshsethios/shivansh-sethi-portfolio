@@ -117,7 +117,7 @@ function ArticlesPost({ index, post }) {
                 <div className={styles.article_container}>
                   <div className={styles.article_container_image}>
                     <div className={styles.article_inner_container_image}>
-                      <img src={imageUrl} className={styles.article_image} />
+                      <img src={imageUrl} className={styles.article_image} alt="" loading="lazy" decoding="async" />
                     </div>
                   </div>
                   <div className={styles.article_container_content}>
@@ -164,7 +164,7 @@ function ArticlesPost({ index, post }) {
                 <div className={styles.article_container}>
                   <div className={styles.article_container_image}>
                     <div className={styles.article_inner_container_image}>
-                      <img src={imageUrl} className={styles.article_image} />
+                      <img src={imageUrl} className={styles.article_image} alt="" loading="lazy" decoding="async" />
                     </div>
                   </div>
                   <div className={styles.article_container_content}>

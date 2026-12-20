@@ -50,7 +50,7 @@ const timelineData = [
     description: "Organized events, concerts, and festive events under the proprietorship of The 5th Chapter.",
     date: "December 2010 - March 2015",
     dateSmall: "Dec '10 - Mar '15",
-    company: "Picadily Hotels",
+    company: "Piccadilly Hotels",
     location: "Chandigarh Area, India",
     imgSrc: "/PiccadillyHotels_logo.png",
   },

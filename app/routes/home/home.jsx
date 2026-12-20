@@ -107,7 +107,7 @@ export const Home = () => {
         title="Revolutionizing IoT Solutions"
         description="Empowering businesses with cutting-edge IoT technology for smarter operations"
         buttonText="Know More"
-        buttonLink="https://aiotize.com/"
+        buttonLink="/contact"
         model={{
           type: 'laptop',
           alt: 'Smart Sparrow lesson builder',
@@ -128,7 +128,7 @@ export const Home = () => {
         description="Recognized for building high-impact, innovation-driven technology ventures"
         buttonText="Know More"
         imgsrc="~/assets/iim-a.png"
-        buttonLink="https://aiotize.com/"
+        buttonLink="/contact"
         custom={true}
         customdivider="NSRCEL"
         model={{
@@ -152,7 +152,7 @@ export const Home = () => {
         title="IIM Ahmedabad Accelerator Alumni"
         description="Selected among promising startups focused on scalable and sustainable growth"
         buttonText="Know More"
-        buttonLink="https://aiotize.com/"
+        buttonLink="/contact"
         custom={true}
         customdivider="CIIE"
         model={{
@@ -175,7 +175,7 @@ export const Home = () => {
         title="Indian Delegate"
         description="Represented India on a global stage, showcasing innovation and entrepreneurship"
         buttonText="Expo 2020 Dubai"
-        buttonLink="https://aiotize.com/"
+        buttonLink="/contact"
         custom={true}
         customdivider="Expo 2020 Dubai"
         model={{

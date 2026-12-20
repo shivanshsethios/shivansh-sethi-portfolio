@@ -6,7 +6,7 @@ import katakana from './katakana.svg';
 
 const testimonials = [
   {
-    name: 'shalini-garg',
+    name: 'Shalini Garg',
     role: 'Application Developer at CIBC',
     message: 'Shivansh is a motivated, forward-thinking and also an intelligent CEO who has lots of knowledge in his field. Broad-minded CEO- his exceptional work flow, skills, ingenuity and comprehension of change requests made the project a dream. He is a wonderful person to work with, and has exceptional expertise in leadership, coaching and motivation.',
     date: 'June 19, 2019',
@@ -15,7 +15,7 @@ const testimonials = [
     linkedin: 'https://www.linkedin.com/in/shalini-garg-35a753161',
   },
   {
-    name: 'ankit-saha',
+    name: 'Ankit Saha',
     role: 'Account Executive at Bazaarvoice',
     message: 'Shivansh is an extremely talented and creative person. Also great mentorship skills. Great to have a senior like him.',
     date: 'January 19, 2019',
@@ -24,7 +24,7 @@ const testimonials = [
     linkedin: 'https://www.linkedin.com/in/ankit-saha-959839150/',
   },
   {
-    name: 'malvika-diwan',
+    name: 'Malvika Diwan',
     role: 'Fulfilment & Experience @ Meesho',
     message: 'Shivansh has been my colleague in JungleWorks. He is a very dedicated and persistent person. Striving to achieve the best is one of his strengths and this shall take him a long way in his career. All in all he is a very good person who motivates others as well. All the luck and wishes to you. All the very best!! Cheers!',
     date: 'January 18, 2019',
@@ -33,7 +33,7 @@ const testimonials = [
     linkedin: 'https://www.linkedin.com/in/malvika-diwan/',
   },
   {
-    name: 'aritra-kumar-pal',
+    name: 'Aritra Kumar Pal',
     role: 'Analyst at HCL Technologies',
     message: 'One of the best mind I have came across in HCL. A true out of the box thinker. It was a great experience to work with you.',
     date: 'January 9, 2019',
@@ -42,7 +42,7 @@ const testimonials = [
     linkedin: 'https://www.linkedin.com/in/aritra-kumar-pal-72140a178/',
   },
   {
-    name: 'randhir-kumar-singh',
+    name: 'Randhir Kumar Singh',
     role: 'CEO and Founder at Hilly Cottages and Resorts Pvt. Ltd.',
     message: 'Shivansh is very bright and has highly futuristic insight in AI based IOT tools, has state of the art solutions in multiple domains..!!! Ex. Smart Homes, Smart Roads, Smart Factories, Smart factories etc. Wishing him all the best in all his future endeavors..!!',
     date: 'July 30, 2018',
@@ -51,7 +51,7 @@ const testimonials = [
     linkedin: 'https://www.linkedin.com/in/randhir-kumar-singh-295a75153/',
   },
   {
-    name: 'chitrarth-sahai',
+    name: 'Chitrarth Sahai',
     role: 'Assistant Manager at KPMG',
     message: 'I have worked for almost an year with Shivansh and he is a headstrong guy who is technically strong and never gives up on pending tasks, he has always met his deliverables on time and tries to help others. For a short span of time, he became the cohesive cog in our team. Cheers mate for a bright future!',
     date: 'July 29, 2018',
@@ -60,7 +60,7 @@ const testimonials = [
     linkedin: 'https://www.linkedin.com/in/chitrarth-sahai-615084115/',
   },
   {
-    name: 'shivam-anand',
+    name: 'Shivam Anand',
     role: 'Senior Product Specialist',
     message: 'Shivansh\'s determination and his percipience for technology is astounding.',
     date: 'July 29, 2018',
@@ -133,7 +133,7 @@ const TestimonialSlider = () => {
           {renderKatakana("laptop", true)}
           <div className="testimonial-container" onClick={() => window.open(testimonials[currentIndex].linkedin, '_blank')} style={{ cursor: 'pointer' }}>
             <p className="testimonial-text">"{testimonials[currentIndex].message}"</p>
-            <img className="testimonial-image" src={testimonials[currentIndex].imgSrc} />
+            <img className="testimonial-image" src={testimonials[currentIndex].imgSrc} alt={`Portrait of ${testimonials[currentIndex].name}`} width="96" height="96" loading="lazy" decoding="async" />
             <h3 className="testimonial-author">{testimonials[currentIndex].name}</h3>
             <p className="testimonial-role">{testimonials[currentIndex].role}</p>
           </div>

@@ -94,7 +94,7 @@
   
   .testimonial-role {
     font-size: 1em;
-    color: #888;
+    color: var(--textBody);
   }
   
   .indicator-container {
@@ -118,7 +118,7 @@
   }
   
   .indicator-dot:hover {
-    background-color: #555;
+    background-color: var(--textBody);
   }
 
   .testimonial-slider {

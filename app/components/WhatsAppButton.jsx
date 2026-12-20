@@ -8,8 +8,9 @@ const WhatsAppButton = () => {
       target="_blank"
       rel="noopener noreferrer"
       className="whatsapp_float"
+      aria-label="Chat on WhatsApp"
     >
-      <i className="fa-brands fa-whatsapp whatsapp-icon"></i>
+      <i aria-hidden="true" className="fa-brands fa-whatsapp whatsapp-icon"></i>
     </a>
   );
 };

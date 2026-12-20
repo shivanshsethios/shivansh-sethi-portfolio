@@ -12,6 +12,7 @@ import rehypeSlug from 'rehype-slug';
 import rehypePrism from '@mapbox/rehype-prism';
 
 const isStorybook = process.argv[1]?.includes('storybook');
+const isDev = process.argv.some(arg => arg === 'dev' || arg.includes('vite:dev'));
 
 export default defineConfig({
   assetsInclude: ['**/*.glb', '**/*.hdr', '**/*.glsl'],
@@ -27,7 +28,7 @@ export default defineConfig({
       remarkPlugins: [remarkFrontmatter, remarkMdxFrontmatter],
       providerImportSource: '@mdx-js/react',
     }),
-    remixCloudflareDevProxy(),
+    ...(isDev ? [remixCloudflareDevProxy()] : []),
     remix({
       routes(defineRoutes) {
         return defineRoutes(route => {

@@ -62,7 +62,7 @@ export const links = () => [
 export const loader = async ({ request, context }) => {
   const { url } = request;
   const { pathname } = new URL(url);
-  const pathnameSliced = pathname.endsWith("/") ? pathname.slice(0, -1) : url;
+  const pathnameSliced = pathname === "/" ? "" : pathname.replace(/\/$/, "");
   const canonicalUrl = `${config.url}${pathnameSliced}`;
 
   const { getSession, commitSession } = createCookieSessionStorage({
@@ -80,14 +80,10 @@ export const loader = async ({ request, context }) => {
   const session = await getSession(request.headers.get("Cookie"));
   const theme = session.get("theme") || "dark";
 
-  return json(
-    { canonicalUrl, theme },
-    {
-      headers: {
-        "Set-Cookie": await commitSession(session),
-      },
-    }
-  );
+  const headers = session.has("theme")
+    ? { "Set-Cookie": await commitSession(session) }
+    : undefined;
+  return json({ canonicalUrl, theme }, { headers });
 };
 
 export default function App() {
